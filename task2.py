@@ -1,0 +1,4 @@
+a = input("Enter your First name: ")
+b = input("Enter your last name: ")
+
+print("Hello!,",a + ' ' + b,"Welcome to python programming") 
